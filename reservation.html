@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Réserver un circuit d'une journée au Cap Bon.">
+  <title>Réserver – Cap Bon Explorer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">Cap Bon Explorer</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item" href="cap-bon.html">Le Cap Bon</a>
+          <a class="navbar-item" href="circuits.html">Circuits</a>
+          <a class="navbar-item is-current" href="reservation.html">Réserver</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero is-small hero-photo hero-photo--small">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-photo__title">Réserver un circuit</h1>
+        <p class="hero-photo__text">Choisis ton circuit et ta date : la confirmation arrive par email sous 24 h. Page de démonstration : aucune donnée n'est envoyée.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="booking">
+      <div class="container">
+        <div class="columns">
+          <div class="column is-8">
+            <form class="box booking-box booking-form" action="#" method="post">
+              <h2 class="title is-4">Tes informations</h2>
+              <div class="columns">
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="booking-name">Nom complet</label>
+                    <div class="control"><input id="booking-name" class="input" type="text" name="nom" autocomplete="name" required></div>
+                  </div>
+                </div>
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="booking-phone">Téléphone</label>
+                    <div class="control"><input id="booking-phone" class="input" type="tel" name="telephone" placeholder="+216 ..." autocomplete="tel"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label" for="booking-email">Email</label>
+                <div class="control"><input id="booking-email" class="input" type="email" name="email" placeholder="toi@exemple.com" autocomplete="email" required></div>
+              </div>
+
+              <h2 class="title is-4 mt-5">Ton circuit</h2>
+              <div class="field">
+                <label class="label" for="booking-tour">Circuit</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="booking-tour" name="circuit">
+                      <option value="poterie" data-price="60">Poterie et souks de Nabeul (60 DT)</option>
+                      <option value="plages" data-price="85">Plages du Cap Bon (85 DT)</option>
+                      <option value="kelibia" data-price="75">Forteresse de Kélibia (75 DT)</option>
+                      <option value="haouaria" data-price="95">Oiseaux d'El Haouaria (95 DT)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="columns">
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="booking-date">Date</label>
+                    <div class="control"><input id="booking-date" class="input" type="date" name="date" min="2026-12-06" required></div>
+                  </div>
+                </div>
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="booking-people">Nombre de personnes</label>
+                    <div class="control"><input id="booking-people" class="input" type="number" name="personnes" min="1" max="12" value="2" required></div>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <p class="label">Formule</p>
+                <div class="control">
+                  <label class="radio"><input type="radio" name="formule" value="standard" checked> Groupe (jusqu'à 12 personnes)</label>
+                  <label class="radio"><input type="radio" name="formule" value="prive"> Guide privé (+40 DT par personne)</label>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label" for="booking-message">Message</label>
+                <div class="control"><textarea id="booking-message" class="textarea" name="message" rows="3" placeholder="Allergies, lieu de prise en charge, questions..."></textarea></div>
+              </div>
+              <button class="button btn-clay is-medium" type="submit">Envoyer la réservation</button>
+            </form>
+          </div>
+
+          <aside class="column is-4">
+            <div class="price-summary">
+              <h2 class="title is-5">Récapitulatif</h2>
+              <p class="price-summary__detail">Poterie et souks de Nabeul · 2 personne(s)</p>
+              <p class="price-summary__total">120 DT</p>
+              <p class="is-size-7">Transport, guide et déjeuner compris. Paiement sur place le jour du circuit.</p>
+            </div>
+            <div class="notification is-info is-light mt-4">
+              Une question ? Appelle-nous au <a href="tel:+21672000000">+216 72 000 000</a> (numéro fictif).
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="button btn-clay is-medium mobile-cta" href="#booking">Réserver maintenant</a>
+
+  <!-- Confirmation -->
+  <div id="modal-confirmation" class="modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head"><p class="modal-card-title">Réservation enregistrée</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body">
+        <p class="confirm-summary has-text-weight-bold"></p>
+        <p class="mt-3">Merci ! Dans un vrai site, tu recevrais un email de confirmation. Tu peux imprimer cette page pour la garder.</p>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-clay" data-close>Fermer</button></footer>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Cap Bon Explorer – projet Intégration Web, FSEG Nabeul</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

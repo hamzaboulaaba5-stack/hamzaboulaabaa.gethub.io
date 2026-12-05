@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio d'un étudiant en E-Business à la FSEG Nabeul, créateur du guide Cap Bon Explorer.">
+  <!-- À PERSONNALISER : remplacer tous les textes entre crochets [ ] par tes vraies informations -->
+  <title>Hamza Boulaaba – Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">Hamza Boulaaba</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item is-current" href="index.html">Accueil</a>
+          <a class="navbar-item" href="cap-bon.html">Le Cap Bon</a>
+          <a class="navbar-item" href="circuits.html">Circuits</a>
+          <a class="navbar-item" href="reservation.html">Réserver</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero-photo hero-photo--small">
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered">
+          <div class="column is-8">
+            <h1 class="title hero-photo__title">Hamza Boulaaba</h1>
+            <p class="hero-photo__text mb-5">Étudiant en Informatique de Gestion (E-Business) à Nabeul. Je crée des sites web pour le tourisme et les commerces de ma région.</p>
+            <div class="buttons">
+              <a class="button btn-clay" href="#projets">Voir mes projets</a>
+              <a class="button btn-outline" href="#contact">Me contacter</a>
+            </div>
+          </div>
+          <aside class="column is-4 is-flex is-justify-content-center">
+            <p class="avatar" aria-hidden="true">HB</p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="apropos">
+      <div class="container narrow">
+        <h2 class="section-title">À propos</h2>
+        <p class="about">Né à Nabeul, je connais bien le Cap Bon et ses villages. J'aime montrer ma région aux visiteurs, et je mets mes compétences web au service des acteurs du tourisme local : maisons d'hôtes, guides et artisans. [Ajoute ici 2 ou 3 phrases sur toi.]</p>
+      </div>
+    </section>
+
+    <section id="parcours" class="section--sand">
+      <div class="container">
+        <h2 class="section-title">Parcours</h2>
+        <div class="columns">
+          <div class="column is-6">
+            <h3 class="title is-4">Formation</h3>
+            <div class="content">
+              <p><strong>2025 – 2026</strong> · Licence Informatique de Gestion, spécialité E-Business, FSEG Nabeul, 3<sup>e</sup> année.</p>
+              <p><strong>[Année]</strong> · Baccalauréat [section], [lycée, ville].</p>
+            </div>
+          </div>
+          <div class="column is-6">
+            <h3 class="title is-4">Expérience</h3>
+            <div class="content">
+              <p><strong>[Été 2025]</strong> · [Stage ou emploi saisonnier], [entreprise ou hôtel, ville] : [mission en une phrase].</p>
+              <p><strong>[Année]</strong> · [Autre expérience : bénévolat, projet associatif, petit job].</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences">
+      <div class="container">
+        <h2 class="section-title">Compétences</h2>
+        <div class="columns">
+          <div class="column is-4">
+            <h3 class="title is-5">Web</h3>
+            <div class="tags"><span class="tag is-info is-light">HTML</span><span class="tag is-info is-light">CSS et Bulma</span><span class="tag is-info is-light">JavaScript</span><span class="tag is-info is-light">PHP</span><span class="tag is-info is-light">SQL</span></div>
+          </div>
+          <div class="column is-4">
+            <h3 class="title is-5">Outils</h3>
+            <div class="tags"><span class="tag is-warning is-light">Figma</span><span class="tag is-warning is-light">Canva</span><span class="tag is-warning is-light">GitHub</span></div>
+          </div>
+          <div class="column is-4">
+            <h3 class="title is-5">Langues</h3>
+            <div class="tags"><span class="tag is-success is-light">Arabe</span><span class="tag is-success is-light">Français</span><span class="tag is-success is-light">Anglais</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="section--sand">
+      <div class="container">
+        <h2 class="section-title">Projets</h2>
+        <p class="section-lead">Mon projet principal du module Intégration Web.</p>
+        <div class="columns">
+          <div class="column is-6">
+            <article class="card tour-card tour-card--featured">
+              <span class="tour-card__ribbon">Projet Bulma</span>
+              <div class="card-content">
+                <h3 class="title is-4">Cap Bon Explorer</h3>
+                <p>Guide de voyage de la région de Nabeul : lieux à visiter, galerie, conseils, circuits d'une journée et réservation en ligne.</p>
+              </div>
+              <footer class="card-footer">
+                <a class="card-footer-item" href="cap-bon.html">Destination</a>
+                <a class="card-footer-item" href="circuits.html">Circuits</a>
+                <a class="card-footer-item" href="reservation.html">Réservation</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-box narrow">
+        <h2 class="section-title">Contact</h2>
+        <p>Email : <a href="mailto:[ton.email@exemple.com]">[ton.email@exemple.com]</a></p>
+        <p>Lieu : Nabeul, Tunisie</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Hamza Boulaaba – FSEG Nabeul, Tunisie</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

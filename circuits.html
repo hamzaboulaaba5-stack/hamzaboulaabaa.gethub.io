@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quatre circuits d'une journée au Cap Bon : poterie, plages, Kélibia et El Haouaria.">
+  <title>Circuits – Cap Bon Explorer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">Cap Bon Explorer</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item" href="cap-bon.html">Le Cap Bon</a>
+          <a class="navbar-item is-current" href="circuits.html">Circuits</a>
+          <a class="navbar-item" href="reservation.html">Réserver</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero-photo hero-photo--small">
+    <div class="hero-body">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ul>
+            <li><a class="has-text-white" href="index.html">Accueil</a></li>
+            <li><a class="has-text-white" href="cap-bon.html">Le Cap Bon</a></li>
+            <li class="is-active"><a class="has-text-white" href="#" aria-current="page">Circuits</a></li>
+          </ul>
+        </nav>
+        <h1 class="title hero-photo__title">Circuits d'une journée</h1>
+        <p class="hero-photo__text">Départ de Nabeul à 8 h 30, retour vers 18 h. Transport, guide et déjeuner compris.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-3-desktop">
+            <article class="card tour-card">
+              <div class="card-content">
+                <h2 class="title is-5">Poterie et souks de Nabeul</h2>
+                <div class="tags"><span class="tag is-danger is-light">Artisanat</span><span class="tag is-light">Facile</span></div>
+                <p>Atelier de poterie, marché aux épices et distillerie de fleur d'oranger.</p>
+                <p class="tour-card__price mt-3">60 DT <small>/ personne</small></p>
+              </div>
+              <footer class="card-footer">
+                <button class="card-footer-item button is-white" data-target="modal-poterie">Détails</button>
+                <a class="card-footer-item" href="reservation.html?circuit=poterie">Réserver</a>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-3-desktop">
+            <article class="card tour-card tour-card--featured">
+              <span class="tour-card__ribbon">Coup de cœur</span>
+              <div class="card-content">
+                <h2 class="title is-5">Plages du Cap Bon</h2>
+                <div class="tags"><span class="tag is-info is-light">Plage</span><span class="tag is-light">Facile</span></div>
+                <p>Trois arrêts baignade entre Hammamet, Korba et la plage d'El Mansoura.</p>
+                <p class="tour-card__price mt-3">85 DT <small>/ personne</small></p>
+              </div>
+              <footer class="card-footer">
+                <button class="card-footer-item button is-white" data-target="modal-plages">Détails</button>
+                <a class="card-footer-item" href="reservation.html?circuit=plages">Réserver</a>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-3-desktop">
+            <article class="card tour-card">
+              <div class="card-content">
+                <h2 class="title is-5">Forteresse de Kélibia</h2>
+                <div class="tags"><span class="tag is-warning is-light">Histoire</span><span class="tag is-light">Moyen</span></div>
+                <p>Visite du fort, du site punique de Kerkouane et déjeuner de poisson au port.</p>
+                <p class="tour-card__price mt-3">75 DT <small>/ personne</small></p>
+              </div>
+              <footer class="card-footer">
+                <button class="card-footer-item button is-white" data-target="modal-kelibia">Détails</button>
+                <a class="card-footer-item" href="reservation.html?circuit=kelibia">Réserver</a>
+              </footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-3-desktop">
+            <article class="card tour-card">
+              <div class="card-content">
+                <h2 class="title is-5">Oiseaux d'El Haouaria</h2>
+                <div class="tags"><span class="tag is-success is-light">Nature</span><span class="tag is-light">Sportif</span></div>
+                <p>Randonnée sur les falaises, grottes et observation des rapaces migrateurs.</p>
+                <p class="tour-card__price mt-3">95 DT <small>/ personne</small></p>
+              </div>
+              <footer class="card-footer">
+                <button class="card-footer-item button is-white" data-target="modal-haouaria">Détails</button>
+                <a class="card-footer-item" href="reservation.html?circuit=haouaria">Réserver</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--sand">
+      <div class="container">
+        <h2 class="section-title">Comparer les circuits</h2>
+        <div class="table-container">
+          <table class="table is-fullwidth is-hoverable compare-table">
+            <thead>
+              <tr><th scope="col">Circuit</th><th scope="col" class="is-number">Prix (DT)</th><th scope="col" class="is-number">Marche (km)</th><th scope="col">Niveau</th><th scope="col">Saison conseillée</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Poterie et souks de Nabeul</td><td class="is-number">60</td><td class="is-number">2</td><td>Facile</td><td>Toute l'année (vendredi pour le marché)</td></tr>
+              <tr><td>Plages du Cap Bon</td><td class="is-number">85</td><td class="is-number">1</td><td>Facile</td><td>Juin à septembre</td></tr>
+              <tr><td>Forteresse de Kélibia</td><td class="is-number">75</td><td class="is-number">4</td><td>Moyen</td><td>Mars à novembre</td></tr>
+              <tr><td>Oiseaux d'El Haouaria</td><td class="is-number">95</td><td class="is-number">8</td><td>Sportif</td><td>Mars à mai</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fenêtres de détail des circuits -->
+  <div id="modal-poterie" class="modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head"><p class="modal-card-title">Poterie et souks de Nabeul</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <ol><li>8 h 30 : atelier de poterie, essai du tour</li><li>11 h : marché aux épices et à la harissa</li><li>13 h : déjeuner dans une maison d'hôtes</li><li>15 h : distillerie de fleur d'oranger</li></ol>
+      </section>
+      <footer class="modal-card-foot"><a class="button btn-clay" href="reservation.html?circuit=poterie">Réserver ce circuit</a></footer>
+    </div>
+  </div>
+  <div id="modal-plages" class="modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head"><p class="modal-card-title">Plages du Cap Bon</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <ol><li>9 h : baignade à Hammamet nord</li><li>12 h : déjeuner de poisson à Korba</li><li>14 h 30 : plage d'El Mansoura à Kélibia</li><li>17 h : coucher de soleil et retour</li></ol>
+      </section>
+      <footer class="modal-card-foot"><a class="button btn-clay" href="reservation.html?circuit=plages">Réserver ce circuit</a></footer>
+    </div>
+  </div>
+  <div id="modal-kelibia" class="modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head"><p class="modal-card-title">Forteresse de Kélibia</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <ol><li>9 h 30 : visite du fort et vue sur le port</li><li>12 h 30 : déjeuner au port de pêche</li><li>14 h 30 : site punique de Kerkouane</li><li>16 h 30 : temps libre à la plage</li></ol>
+      </section>
+      <footer class="modal-card-foot"><a class="button btn-clay" href="reservation.html?circuit=kelibia">Réserver ce circuit</a></footer>
+    </div>
+  </div>
+  <div id="modal-haouaria" class="modal">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head"><p class="modal-card-title">Oiseaux d'El Haouaria</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <ol><li>9 h : randonnée sur la crête du Jebel Haouaria</li><li>11 h 30 : observation des rapaces avec un guide</li><li>13 h : pique-nique face à la mer</li><li>15 h : visite des grottes</li></ol>
+      </section>
+      <footer class="modal-card-foot"><a class="button btn-clay" href="reservation.html?circuit=haouaria">Réserver ce circuit</a></footer>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Cap Bon Explorer – projet Intégration Web, FSEG Nabeul</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
