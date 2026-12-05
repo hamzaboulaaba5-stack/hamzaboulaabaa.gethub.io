@@ -1,9 +1,7 @@
-// Cap Bon Explorer – JavaScript minimal.
-// Il ajoute ou retire des classes (CSS Best Practices Guide, règle 10)
-// et calcule le prix de la réservation.
+
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Menu burger sur mobile
+
   document.querySelectorAll(".navbar-burger").forEach(function (burger) {
     burger.addEventListener("click", function () {
       var menu = document.getElementById(burger.dataset.target);
@@ -13,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Fenêtres modales
+ 
   function closeModal(modal) { modal.classList.remove("is-active"); }
   document.querySelectorAll("[data-target^='modal-']").forEach(function (button) {
     button.addEventListener("click", function () {
@@ -29,7 +27,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Réservation : prix = prix du circuit x personnes (+ 40 DT par personne avec guide privé)
   var form = document.querySelector(".booking-form");
   if (!form) { return; }
   var tour = form.querySelector("#booking-tour");
@@ -50,14 +47,12 @@ document.addEventListener("DOMContentLoaded", function () {
   form.addEventListener("change", updatePrice);
   updatePrice();
 
-  // Pré-sélection du circuit depuis circuits.html (reservation.html?circuit=kelibia)
   var wanted = new URLSearchParams(window.location.search).get("circuit");
   if (wanted && tour.querySelector("option[value='" + wanted + "']")) {
     tour.value = wanted;
     updatePrice();
   }
 
-  // Démonstration : aucune donnée n'est envoyée, on affiche la confirmation
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     document.querySelector(".confirm-summary").textContent = detail.textContent + " – total " + total.textContent;
