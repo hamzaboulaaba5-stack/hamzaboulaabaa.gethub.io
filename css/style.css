@@ -1,14 +1,4 @@
-/* ==========================================================
-   Cap Bon Explorer – Hamza Boulaaba
-   Guide de voyage de la région de Nabeul
-   Feuille externe chargée APRÈS Bulma (Ch1 : cascade).
-   Organisation (CSS Best Practices Guide, règle 4) :
-   1. Variables  2. Base  3. Layout + grille maison (Ch5)
-   4. Composants  5. États  6. Responsive  7. Impression
-   Aucun style inline, aucun !important. Classes en BEM.
-   ========================================================== */
 
-/* ---------- 1. Variables ---------- */
 :root {
   --color-sea: #1b6ca8;
   --color-sea-dark: #124e7a;
@@ -18,16 +8,15 @@
   --color-clay-dark: #9e3f2c;
   --color-olive: #6b7f3a;
   --color-ink: #2b2a28;
-  --font-title: "Playfair Display", Georgia, serif;      /* Ch3 : famille serif */
-  --font-text: "Nunito", Arial, sans-serif;              /* Ch3 : famille sans-serif */
+  --font-title: "Playfair Display", Georgia, serif;      
+  --font-text: "Nunito", Arial, sans-serif;             
   --radius: 0.75rem;
   --space: 1.5rem;
 }
 
-/* ---------- 2. Base ---------- */
-* { box-sizing: border-box; }                           /* Ch4 / Ch5 */
+* { box-sizing: border-box; }                          
 
-body {                                                   /* Ch1 : héritage */
+body {                                                  
   font-family: var(--font-text);
   color: var(--color-ink);
   background-color: var(--color-sand-light);
@@ -37,29 +26,26 @@ body {                                                   /* Ch1 : héritage */
 h1, h2, h3, h4,
 .title { font-family: var(--font-title); color: var(--color-sea-dark); }
 
-/* ---------- 3. Layout ---------- */
+
 main section { padding: 4rem var(--space); }
 .section--sand { background-color: var(--color-sand); }
 .section-title { font-size: 2rem; margin-bottom: 0.5rem; }
 .section-lead { max-width: 62ch; margin-bottom: 2rem; }
 
-/* Bloc centré (Ch4 : margin auto + largeur) */
 .narrow { max-width: 760px; margin: 0 auto; }
 
-/* Grille maison 12 colonnes (Ch5), mobile first : 100 % par défaut */
+
 .row::after { content: ""; clear: both; display: table; }
-[class*="col-"] { float: left; width: 100%; padding: 0.5rem; }   /* sélecteur d'attribut */
+[class*="col-"] { float: left; width: 100%; padding: 0.5rem; }  
 
-/* ---------- 4. Composants ---------- */
 
-/* Navbar */
+
 .site-nav { background-color: #ffffff; border-bottom: 3px solid var(--color-sand); }
 .site-nav__brand { font: 700 1.3rem var(--font-title); color: var(--color-sea-dark); }
 .site-nav .navbar-item.is-current { color: var(--color-clay); font-weight: 700; }
 
-/* Hero plein écran avec image de fond (Ch3) */
 .hero-photo {
-  /* Remplacer le dégradé par une vraie photo : url("../img/hammamet.jpg") */
+
   background-image: linear-gradient(rgba(18, 78, 122, 0.55), rgba(18, 78, 122, 0.55)),
                     linear-gradient(160deg, #6fb3d9 0%, #1b6ca8 55%, #f2e3c6 100%);
   background-position: center;
@@ -71,15 +57,15 @@ main section { padding: 4rem var(--space); }
 .hero-photo__title {
   font-size: 2.6rem;
   color: #ffffff;
-  text-shadow: 2px 2px rgba(0, 0, 0, 0.4);              /* Ch3 : text-shadow */
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.4);              
 }
 .hero-photo__text { max-width: 50ch; font-size: 1.2rem; color: #f4f8fb; }
 
-/* Boutons */
+
 a.btn-clay, button.btn-clay { background-color: var(--color-clay); border-color: var(--color-clay); color: #ffffff; font-weight: 700; }
 a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ffffff; }
 
-/* Avatar du portfolio */
+
 .avatar {
   display: flex;
   align-items: center;
@@ -92,7 +78,7 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
   color: var(--color-clay);
 }
 
-/* Lettrine (Ch2 : pseudo-élément) */
+
 .about::first-letter {
   float: left;
   padding-right: 0.4rem;
@@ -101,7 +87,7 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
 }
 .about::first-line { font-weight: 700; }
 
-/* Cartes des lieux */
+
 .place-card { height: 100%; border-radius: var(--radius); overflow: hidden; }
 .place-card__image {
   height: 10rem;
@@ -112,16 +98,14 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
   color: #ffffff;
   text-shadow: 1px 1px rgba(0, 0, 0, 0.4);
 }
-/* Une couleur par lieu, à remplacer par background-image: url("../img/...") */
 .place-card__image--hammamet { background-color: #2f86c0; }
 .place-card__image--nabeul { background-color: var(--color-clay); }
 .place-card__image--kelibia { background-color: #c99a3b; }
 .place-card__image--korbous { background-color: var(--color-olive); }
 .place-card__image--haouaria { background-color: #4f6d8a; }
 .place-card__image--kerkouane { background-color: #a3765a; }
-.place-card p { margin-bottom: 0.5rem; }                 /* balises imbriquées */
+.place-card p { margin-bottom: 0.5rem; }                 
 
-/* Galerie (grille maison) */
 .gallery__item {
   display: flex;
   align-items: flex-end;
@@ -138,8 +122,7 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
 .gallery__item--5 { background-color: #2d5f86; }
 .gallery__item--6 { background-color: #b5654b; }
 
-/* Article des conseils : image flottante (Ch4) */
-.tips > article { margin-bottom: 2rem; }                 /* enfant direct */
+.tips > article { margin-bottom: 2rem; }                 
 .tips__figure {
   float: left;
   width: 9rem;
@@ -153,7 +136,6 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
 .tips__figure--wallet { background-color: var(--color-clay); }
 .tips__clear { clear: both; }
 
-/* Plats (media object Bulma) */
 .dish__name { font: 700 1.15rem var(--font-title); }
 .dish__badge {
   display: inline-block;
@@ -163,10 +145,8 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
   background-color: var(--color-clay);
 }
 
-/* Cartes de circuits */
 .tour-card { position: relative; height: 100%; border-radius: var(--radius); }
 .tour-card--featured { border: 2px solid var(--color-clay); }
-/* Ruban en position absolue (Ch4) */
 .tour-card__ribbon {
   position: absolute;
   top: -0.8rem;
@@ -186,16 +166,14 @@ a.btn-outline { background-color: transparent; border-color: #ffffff; color: #ff
 
 .compare-table .is-number { text-align: right; }
 
-/* Réservation */
+
 .booking-box { border-top: 5px solid var(--color-sea); }
 .price-summary { padding: var(--space); border-radius: var(--radius); background-color: var(--color-sand); }
 .price-summary__total { font: 700 2rem var(--font-title); color: var(--color-clay); }
-/* Ch2 : sélecteurs d'attribut sur les champs */
 input[type="date"], input[type="number"], input[type="tel"] { border-color: #d9cbb0; }
 button[type="submit"] { cursor: pointer; }
 a[href^="tel"] { font-weight: 700; color: var(--color-sea-dark); }
 
-/* Bouton fixe en bas de l'écran sur mobile (Ch4 : position fixed) */
 .mobile-cta {
   position: fixed;
   right: 1rem;
@@ -205,13 +183,10 @@ a[href^="tel"] { font-weight: 700; color: var(--color-sea-dark); }
   box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.25);
 }
 
-/* Pied de page */
 .site-footer { padding: 2rem var(--space) 5rem; background-color: var(--color-sea-dark); color: #d7e6f2; }
 
-/* Un seul id stylé dans le site */
 #booking { scroll-margin-top: 4rem; }
 
-/* ---------- 5. États (Ch2) ---------- */
 .site-nav .navbar-item:hover { background-color: var(--color-sand-light); color: var(--color-clay); }
 .place-card:hover, .tour-card:hover { box-shadow: 0 0.75rem 1.5rem rgba(18, 78, 122, 0.18); }   /* Ch4 */
 a.btn-clay:hover, button.btn-clay:hover { background-color: var(--color-clay-dark); color: #ffffff; }
@@ -223,7 +198,6 @@ a.btn-outline:hover { background-color: #ffffff; color: var(--color-sea-dark); }
 .contact-box a:hover { color: var(--color-clay); text-decoration: underline; }
 .contact-box a:active { color: var(--color-clay-dark); }
 
-/* ---------- 6. Responsive : mobile first (Ch5) ---------- */
 @media screen and (min-width: 769px) {
   .hero-photo__title { font-size: 3.6rem; }
   .section-title { font-size: 2.4rem; }
@@ -234,7 +208,6 @@ a.btn-outline:hover { background-color: #ffffff; color: var(--color-sea-dark); }
   .site-footer { padding-bottom: 2rem; }
 }
 
-/* ---------- 7. Impression (Ch5 : @media print) ---------- */
 @media print {
   .site-nav, .site-footer, .mobile-cta, .hero { display: none; }
   body { background-color: #ffffff; color: #000000; font-size: 110%; }
